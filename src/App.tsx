@@ -35,7 +35,7 @@ const initialSelectedBoardCards: KnownBoardCards = [
 ];
 
 function App() {
-  const [playerCount, setPlayerCount] = useState<number>(5);
+  const [playerCount, setPlayerCount] = useState<number>(4);
   const [boardCardCount, setBoardCardCount] = useState<number>(
     BOARD_CARD_COUNTS.FLOP
   );
